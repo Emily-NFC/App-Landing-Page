@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["F6427Z3G93.com.nationalfitnesscampaign.FitnessCourtLive"],
+        "components": [
+          {
+            "/": "/",
+            "comment": "A Fitness Court QR scan opens the Fitness Court app when it is installed"
+          }
+        ]
+      }
+    ]
+  }
+}
