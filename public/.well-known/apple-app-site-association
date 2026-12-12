@@ -5,18 +5,8 @@
         "appIDs": ["F6427Z3G93.com.nationalfitnesscampaign.FitnessCourtLive"],
         "components": [
           {
-            "/": "/",
-            "comment": "A Fitness Court QR scan opens the Fitness Court app when it is installed"
-          },
-          {
-            "/": "/vegas",
-            "?": { "qr": "FC-*" },
-            "comment": "A Vegas Fitness Court QR (qr=FC-...) opens the app at that Fitness Court. Station signs and A-frames keep the Vegas page"
-          },
-          {
-            "/": "/vegas",
-            "?": { "court": "?*" },
-            "comment": "A Fitness Court code that names the court by app id opens the app there"
+            "/": "*",
+            "comment": "Every QR link on this site opens the Fitness Court app when it is installed"
           }
         ]
       }
